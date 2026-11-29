@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0f1226">
+<title>مين الواد؟ - قرعة الصوابع</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<header id="top">
+  <div class="brand">مين الواد؟</div>
+  <div class="opts">
+    <span class="lbl">الفائزين</span>
+    <button class="chip on" data-n="1">١</button>
+    <button class="chip" data-n="2">٢</button>
+    <button class="chip" data-n="3">٣</button>
+    <button id="snd" class="chip icon" aria-label="الصوت">🔊</button>
+  </div>
+</header>
+<div id="pibar" hidden>
+  <span id="piwho" hidden></span>
+  <button id="pilogin" class="chip pill">دخول بحساب Pi</button>
+  <button id="pitip" class="chip pill" hidden>ادعم المطور ١ Pi</button>
+  <div id="pimsg" hidden></div>
+</div>
+<div id="hint">
+  <div class="big">حطوا صوابعكم على الشاشة</div>
+  <div class="small">كل واحد يحط صبع واحد ويفضل ثابت<br>بعد ٣ ثواني التطبيق يختار واحد بالعشوائي</div>
+</div>
+<div id="result" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="pi.js"></script>
+</body>
+</html>
